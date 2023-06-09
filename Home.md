@@ -5,7 +5,7 @@ Yeah, it is possible with this.
 
 # How to use
 Install:  
-`pip install pytale` to install pytale.  
+`pip install pytale`
 
 And `import pytale` on your project.
 
